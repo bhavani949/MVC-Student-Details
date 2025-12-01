@@ -1,0 +1,20 @@
+[
+  {
+    "id": "101",
+    "name": "Raja",
+    "age": "23",
+    "feedback": "good school",
+    "grade": "12",
+    "score": "560",
+    "passedYear": "2001"
+  },
+  {
+    "id": "102",
+    "name": "s.devedharshini",
+    "age": "21",
+    "feedback": "good",
+    "grade": "12",
+    "score": "500",
+    "passedYear": "2022"
+  }
+]
